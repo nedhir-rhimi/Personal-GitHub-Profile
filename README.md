@@ -10,7 +10,7 @@
   <a href="mailto:rhimi.nedhir@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail" alt="Gmail"/>
   </a>
-  <a href="https://github.com/rhnedhirrh">
+  <a href="https://github.com/nedhir-rhimi">
     <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" alt="GitHub"/>
   </a>
 </p>
