@@ -122,45 +122,6 @@
 
 ---
 
-### 🏆 Featured Projects & Experiences
-
-<table>
-  <tr>
-    <td width="50%">
-      <h3>🤖 DevZone AI Assistant</h3>
-      <p>Intelligent AI assistant built with Gemini, Flask, Next.js and MongoDB, featuring conversational AI and document/web content processing.</p>
-    </td>
-    <td width="50%">
-      <h3>🛰️ CMA CGM – Satellite Segmentation</h3>
-      <p>Deep Learning solution using U-Net for satellite image segmentation, achieving 92.4% IoU, combined with CrewAI agents to automate workflows.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3>🔍 Sagemcom – PCB Detection</h3>
-      <p>Computer Vision pipeline combining YOLOv8 and CoAtNet for PCB component detection and classification, trained on approximately 4,000 images.</p>
-    </td>
-    <td width="50%">
-      <h3>🏆 AI & Finance Hackathon</h3>
-      <p>24-hour AI and finance competition, developing an innovative solution with a team and winning a 2,500 TND prize.</p>
-    </td>
-  </tr>
-</table>
-
----
-
-### 📈 GitHub Statistics
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=rhnedhirrh&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats"/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rhnedhirrh&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
-</p>
-
-<p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=rhnedhirrh&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-</p>
-
----
 
 <p align="center">
   ⭐ <i>Always learning, building, and exploring the possibilities of Artificial Intelligence.</i> ⭐
