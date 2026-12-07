@@ -1,44 +1,167 @@
-# Hi 👋, I'm Nedhir Rhimi
 
-### AI & Data Science Engineering Student | AI Engineer
+<h1 align="center">Hi 👋, I'm Nedhir Rhimi</h1>
+
+<h3 align="center">AI & Data Science Engineering Student | AI Engineer</h3>
+
+<p align="center">
+  <a href="https://linkedin.com/in/nedhir-rhimi-820b31275">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:rhimi.nedhir@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail" alt="Gmail"/>
+  </a>
+  <a href="https://github.com/rhnedhirrh">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" alt="GitHub"/>
+  </a>
+</p>
+
+---
+
+### 👨‍💻 About Me
 
 - 🔭 I'm currently working on **Building Agentic AI, RAG & Multimodal AI Systems**
 - 🌱 I'm currently exploring **Advanced LLM Architectures, GraphRAG, AI Agents & Vision-Language Models**
 - 🎓 Final-year Engineering Student at **ESPRIT**, specializing in Artificial Intelligence & Data Science.
 - 💡 Passionate about transforming real-world challenges into intelligent AI-powered solutions.
 
-\<h3 align="left">Connect with me:\</h3>
+---
 
-\<p align="left"> \<a href="[https://linkedin.com/in/nedhir-rhimi-820b31275](https://linkedin.com/in/nedhir-rhimi-820b31275)" target="\_blank">\<img align="center" src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" alt="linkedin" height="40" width="40" />\</a> \<a href="mailto\:rhimi.nedhir\@gmail.com">\<img align="center" src="[https://skillicons.dev/icons?i=gmail](https://skillicons.dev/icons?i=gmail)" alt="email" height="40" width="40" />\</a> \<a href="[https://github.com/rhnedhirrh](https://github.com/rhnedhirrh)" target="\_blank">\<img align="center" src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" alt="github" height="40" width="40" />\</a> \</p>
+### 🤝 Connect with me
 
-\<h3 align="left">Languages and Tools:\</h3>
-
-\<h4 align="left">🤖 AI/ML & Deep Learning:\</h4> \<p align="left"> \<a href="[https://pytorch.org/](https://pytorch.org/)" target="\_blank">\<img src="[https://skillicons.dev/icons?i=pytorch](https://skillicons.dev/icons?i=pytorch)" width="40" height="40" alt="pytorch"/>\</a> \<a href="[https://www.tensorflow.org/](https://www.tensorflow.org/)" target="\_blank">\<img src="[https://skillicons.dev/icons?i=tensorflow](https://skillicons.dev/icons?i=tensorflow)" width="40" height="40" alt="tensorflow"/>\</a> \<a href="[https://scikit-learn.org/](https://scikit-learn.org/)" target="\_blank">\<img src="[https://skillicons.dev/icons?i=sklearn](https://skillicons.dev/icons?i=sklearn)" width="40" height="40" alt="scikit-learn"/>\</a> \<a href="[https://opencv.org/](https://opencv.org/)" target="\_blank">\<img src="[https://skillicons.dev/icons?i=opencv](https://skillicons.dev/icons?i=opencv)" width="40" height="40" alt="opencv"/>\</a> \<a href="[https://huggingface.co/](https://huggingface.co/)" target="\_blank">\<img src="[https://cdn.simpleicons.org/huggingface](https://cdn.simpleicons.org/huggingface)" width="40" height="40" alt="huggingface"/>\</a> \<a href="[https://keras.io/](https://keras.io/)" target="\_blank">\<img src="[https://skillicons.dev/icons?i=keras](https://skillicons.dev/icons?i=keras)" width="40" height="40" alt="keras"/>\</a> \</p>
-
-\<h4 align="left">🧠 LLMs, RAG & Agentic AI:\</h4> \<p align="left"> \<a href="[https://www.langchain.com/](https://www.langchain.com/)" target="\_blank">\<img src="[https://cdn.simpleicons.org/langchain/1C3C3C](https://cdn.simpleicons.org/langchain/1C3C3C)" width="40" height="40" alt="langchain"/>\</a> \<a href="[https://www.crewai.com/](https://www.crewai.com/)" target="\_blank">\<img src="[https://cdn.simpleicons.org/crewai](https://cdn.simpleicons.org/crewai)" width="40" height="40" alt="crewai"/>\</a> \<a href="[https://ai.google.dev/](https://ai.google.dev/)" target="\_blank">\<img src="[https://cdn.simpleicons.org/googlegemini](https://cdn.simpleicons.org/googlegemini)" width="40" height="40" alt="gemini"/>\</a> \<a href="[https://ollama.com/](https://ollama.com/)" target="\_blank">\<img src="[https://cdn.simpleicons.org/ollama](https://cdn.simpleicons.org/ollama)" width="40" height="40" alt="ollama"/>\</a> \<a href="[https://www.llama.com/](https://www.llama.com/)" target="\_blank">\<img src="[https://cdn.simpleicons.org/meta](https://cdn.simpleicons.org/meta)" width="40" height="40" alt="llama"/>\</a> \</p>
-
-\<h4 align="left">📊 Data Science & Processing:\</h4> \<p align="left"> \<a href="[https://numpy.org/](https://numpy.org/)" target="\_blank">\<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg)" width="40" height="40" alt="numpy"/>\</a> \<a href="[https://pandas.pydata.org/](https://pandas.pydata.org/)" target="\_blank">\<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg)" width="40" height="40" alt="pandas"/>\</a> \<a href="[https://matplotlib.org/](https://matplotlib.org/)" target="\_blank">\<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg)" width="40" height="40" alt="matplotlib"/>\</a> \<a href="[https://jupyter.org/](https://jupyter.org/)" target="\_blank">\<img src="[https://skillicons.dev/icons?i=jupyter](https://skillicons.dev/icons?i=jupyter)" width="40" height="40" alt="jupyter"/>\</a> \</p>
-
-\<h4 align="left">💻 Programming Languages:\</h4> \<p align="left"> \<a href="[https://www.python.org/](https://www.python.org/)" target="\_blank">\<img src="[https://skillicons.dev/icons?i=python](https://skillicons.dev/icons?i=python)" width="40" height="40" alt="python"/>\</a> \<a href="[https://www.mysql.com/](https://www.mysql.com/)" target="\_blank">\<img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)" width="40" height="40" alt="mysql"/>\</a> \<a href="[https://www.typescriptlang.org/](https://www.typescriptlang.org/)" target="\_blank">\<img src="[https://skillicons.dev/icons?i=typescript](https://skillicons.dev/icons?i=typescript)" width="40" height="40" alt="typescript"/>\</a> \<a href="[https://www.javascript.com/](https://www.javascript.com/)" target="\_blank">\<img src="[https://skillicons.dev/icons?i=javascript](https://skillicons.dev/icons?i=javascript)" width="40" height="40" alt="javascript"/>\</a> \</p>
-
-\<h4 align="left">⚙️ Backend & APIs:\</h4> \<p align="left"> \<a href="[https://flask.palletsprojects.com/](https://flask.palletsprojects.com/)" target="\_blank">\<img src="[https://skillicons.dev/icons?i=flask](https://skillicons.dev/icons?i=flask)" width="40" height="40" alt="flask"/>\</a> \<a href="[https://fastapi.tiangolo.com/](https://fastapi.tiangolo.com/)" target="\_blank">\<img src="[https://skillicons.dev/icons?i=fastapi](https://skillicons.dev/icons?i=fastapi)" width="40" height="40" alt="fastapi"/>\</a> \<a href="[https://nodejs.org/](https://nodejs.org/)" target="\_blank">\<img src="[https://skillicons.dev/icons?i=nodejs](https://skillicons.dev/icons?i=nodejs)" width="40" height="40" alt="nodejs"/>\</a> \<a href="[https://streamlit.io/](https://streamlit.io/)" target="\_blank">\<img src="[https://cdn.simpleicons.org/streamlit/FF4B4B](https://cdn.simpleicons.org/streamlit/FF4B4B)" width="40" height="40" alt="streamlit"/>\</a> \</p>
-
-\<h4 align="left">🌐 Frontend:\</h4> \<p align="left"> \<a href="[https://nextjs.org/](https://nextjs.org/)" target="\_blank">\<img src="[https://skillicons.dev/icons?i=nextjs](https://skillicons.dev/icons?i=nextjs)" width="40" height="40" alt="nextjs"/>\</a> \<a href="[https://react.dev/](https://react.dev/)" target="\_blank">\<img src="[https://skillicons.dev/icons?i=react](https://skillicons.dev/icons?i=react)" width="40" height="40" alt="react"/>\</a> \<a href="[https://tailwindcss.com/](https://tailwindcss.com/)" target="\_blank">\<img src="[https://skillicons.dev/icons?i=tailwind](https://skillicons.dev/icons?i=tailwind)" width="40" height="40" alt="tailwind"/>\</a> \</p>
-
-\<h4 align="left">🗄️ Databases:\</h4> \<p align="left"> \<a href="[https://www.mongodb.com/](https://www.mongodb.com/)" target="\_blank">\<img src="[https://skillicons.dev/icons?i=mongodb](https://skillicons.dev/icons?i=mongodb)" width="40" height="40" alt="mongodb"/>\</a> \<a href="[https://www.postgresql.org/](https://www.postgresql.org/)" target="\_blank">\<img src="[https://skillicons.dev/icons?i=postgres](https://skillicons.dev/icons?i=postgres)" width="40" height="40" alt="postgresql"/>\</a> \<a href="[https://www.mysql.com/](https://www.mysql.com/)" target="\_blank">\<img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)" width="40" height="40" alt="mysql"/>\</a> \</p>
-
-\<h4 align="left">🚀 DevOps, MLOps & Tools:\</h4> \<p align="left"> \<a href="[https://www.docker.com/](https://www.docker.com/)" target="\_blank">\<img src="[https://skillicons.dev/icons?i=docker](https://skillicons.dev/icons?i=docker)" width="40" height="40" alt="docker"/>\</a> \<a href="[https://kubernetes.io/](https://kubernetes.io/)" target="\_blank">\<img src="[https://skillicons.dev/icons?i=kubernetes](https://skillicons.dev/icons?i=kubernetes)" width="40" height="40" alt="kubernetes"/>\</a> \<a href="[https://git-scm.com/](https://git-scm.com/)" target="\_blank">\<img src="[https://skillicons.dev/icons?i=git](https://skillicons.dev/icons?i=git)" width="40" height="40" alt="git"/>\</a> \<a href="[https://www.linux.org/](https://www.linux.org/)" target="\_blank">\<img src="[https://skillicons.dev/icons?i=linux](https://skillicons.dev/icons?i=linux)" width="40" height="40" alt="linux"/>\</a> \<a href="[https://mlflow.org/](https://mlflow.org/)" target="\_blank">\<img src="[https://cdn.simpleicons.org/mlflow/0194E2](https://cdn.simpleicons.org/mlflow/0194E2)" width="40" height="40" alt="mlflow"/>\</a> \<a href="[https://n8n.io/](https://n8n.io/)" target="\_blank">\<img src="[https://cdn.simpleicons.org/n8n/EA4B71](https://cdn.simpleicons.org/n8n/EA4B71)" width="40" height="40" alt="n8n"/>\</a> \</p>
-
-\<h3 align="left">🏆 Featured Projects & Experiences:\</h3>
-
-\<table> \<tr> \<td width="50%"> \<b>🤖 DevZone AI Assistant\</b>\<br/> Intelligent AI assistant built with Gemini, Flask, Next.js and MongoDB, featuring conversational AI and document/web content processing. \</td> \<td width="50%"> \<b>🛰️ Satellite Image Segmentation – CMA CGM\</b>\<br/> Deep Learning solution using U-Net for satellite image segmentation, achieving 92.4% IoU, combined with CrewAI agents to automate workflows. \</td> \</tr> \<tr> \<td width="50%"> \<b>🔍 PCB Defect Detection – Sagemcom\</b>\<br/> Computer Vision pipeline combining YOLOv8 and CoAtNet for PCB component detection and classification, trained on approximately 4,000 images. \</td> \<td width="50%"> \<b>🏆 Hackathon – AI & Finance\</b>\<br/> 24-hour AI and finance hackathon experience, developing an innovative solution with a team and winning a 2,500 TND prize. \</td> \</tr> \</table>
-
-\<h3 align="left">📈 GitHub Statistics:\</h3>
-
-\<p> \<img src="[https://github-readme-stats.vercel.app/api?username=rhnedhirrh&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=rhnedhirrh\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="Nedhir's GitHub Stats"/> \</p>
-
-\<p> \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=rhnedhirrh&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=rhnedhirrh\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages"/> \</p>
+<p align="left">
+  <a href="https://linkedin.com/in/nedhir-rhimi-820b31275" target="_blank">
+    <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" width="40" height="40"/>
+  </a>
+  <a href="mailto:rhimi.nedhir@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" alt="Gmail" width="40" height="40"/>
+  </a>
+  <a href="https://github.com/rhnedhirrh" target="_blank">
+    <img src="https://skillicons.dev/icons?i=github" alt="GitHub" width="40" height="40"/>
+  </a>
+</p>
 
 ---
 
-⭐ *Always learning, building, and exploring the possibilities of Artificial Intelligence.*
+### 🛠️ Languages and Tools
+
+#### 🤖 AI/ML & Deep Learning
+
+<p align="left">
+  <a href="https://pytorch.org/"><img src="https://skillicons.dev/icons?i=pytorch" width="40" height="40" alt="PyTorch"/></a>
+  <a href="https://www.tensorflow.org/"><img src="https://skillicons.dev/icons?i=tensorflow" width="40" height="40" alt="TensorFlow"/></a>
+  <a href="https://scikit-learn.org/"><img src="https://skillicons.dev/icons?i=sklearn" width="40" height="40" alt="Scikit-learn"/></a>
+  <a href="https://opencv.org/"><img src="https://skillicons.dev/icons?i=opencv" width="40" height="40" alt="OpenCV"/></a>
+  <a href="https://huggingface.co/"><img src="https://cdn.simpleicons.org/huggingface" width="40" height="40" alt="Hugging Face"/></a>
+  <a href="https://keras.io/"><img src="https://skillicons.dev/icons?i=keras" width="40" height="40" alt="Keras"/></a>
+</p>
+
+#### 🧠 LLMs, RAG & Agentic AI
+
+<p align="left">
+  <a href="https://www.langchain.com/"><img src="https://cdn.simpleicons.org/langchain/1C3C3C" width="40" height="40" alt="LangChain"/></a>
+  <a href="https://www.crewai.com/"><img src="https://cdn.simpleicons.org/crewai" width="40" height="40" alt="CrewAI"/></a>
+  <a href="https://ai.google.dev/"><img src="https://cdn.simpleicons.org/googlegemini" width="40" height="40" alt="Gemini"/></a>
+  <a href="https://ollama.com/"><img src="https://cdn.simpleicons.org/ollama" width="40" height="40" alt="Ollama"/></a>
+  <a href="https://www.llama.com/"><img src="https://cdn.simpleicons.org/meta" width="40" height="40" alt="Meta AI"/></a>
+</p>
+
+#### 📊 Data Science & Processing
+
+<p align="left">
+  <a href="https://numpy.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="40" height="40" alt="NumPy"/></a>
+  <a href="https://pandas.pydata.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="40" height="40" alt="Pandas"/></a>
+  <a href="https://matplotlib.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="40" height="40" alt="Matplotlib"/></a>
+  <a href="https://jupyter.org/"><img src="https://skillicons.dev/icons?i=jupyter" width="40" height="40" alt="Jupyter"/></a>
+</p>
+
+#### 💻 Programming Languages
+
+<p align="left">
+  <a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=python" width="40" height="40" alt="Python"/></a>
+  <a href="https://www.typescriptlang.org/"><img src="https://skillicons.dev/icons?i=typescript" width="40" height="40" alt="TypeScript"/></a>
+  <a href="https://www.javascript.com/"><img src="https://skillicons.dev/icons?i=javascript" width="40" height="40" alt="JavaScript"/></a>
+  <a href="https://en.cppreference.com/w/c"><img src="https://skillicons.dev/icons?i=c" width="40" height="40" alt="C"/></a>
+  <a href="https://en.cppreference.com/w/cpp"><img src="https://skillicons.dev/icons?i=cpp" width="40" height="40" alt="C++"/></a>
+</p>
+
+#### ⚙️ Backend & APIs
+
+<p align="left">
+  <a href="https://flask.palletsprojects.com/"><img src="https://skillicons.dev/icons?i=flask" width="40" height="40" alt="Flask"/></a>
+  <a href="https://fastapi.tiangolo.com/"><img src="https://skillicons.dev/icons?i=fastapi" width="40" height="40" alt="FastAPI"/></a>
+  <a href="https://nodejs.org/"><img src="https://skillicons.dev/icons?i=nodejs" width="40" height="40" alt="Node.js"/></a>
+  <a href="https://streamlit.io/"><img src="https://cdn.simpleicons.org/streamlit/FF4B4B" width="40" height="40" alt="Streamlit"/></a>
+</p>
+
+#### 🌐 Frontend
+
+<p align="left">
+  <a href="https://nextjs.org/"><img src="https://skillicons.dev/icons?i=nextjs" width="40" height="40" alt="Next.js"/></a>
+  <a href="https://react.dev/"><img src="https://skillicons.dev/icons?i=react" width="40" height="40" alt="React"/></a>
+  <a href="https://tailwindcss.com/"><img src="https://skillicons.dev/icons?i=tailwind" width="40" height="40" alt="Tailwind CSS"/></a>
+</p>
+
+#### 🗄️ Databases
+
+<p align="left">
+  <a href="https://www.mongodb.com/"><img src="https://skillicons.dev/icons?i=mongodb" width="40" height="40" alt="MongoDB"/></a>
+  <a href="https://www.postgresql.org/"><img src="https://skillicons.dev/icons?i=postgres" width="40" height="40" alt="PostgreSQL"/></a>
+  <a href="https://www.mysql.com/"><img src="https://skillicons.dev/icons?i=mysql" width="40" height="40" alt="MySQL"/></a>
+</p>
+
+#### 🚀 DevOps, MLOps & Tools
+
+<p align="left">
+  <a href="https://www.docker.com/"><img src="https://skillicons.dev/icons?i=docker" width="40" height="40" alt="Docker"/></a>
+  <a href="https://kubernetes.io/"><img src="https://skillicons.dev/icons?i=kubernetes" width="40" height="40" alt="Kubernetes"/></a>
+  <a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" width="40" height="40" alt="Git"/></a>
+  <a href="https://www.linux.org/"><img src="https://skillicons.dev/icons?i=linux" width="40" height="40" alt="Linux"/></a>
+  <a href="https://mlflow.org/"><img src="https://cdn.simpleicons.org/mlflow/0194E2" width="40" height="40" alt="MLflow"/></a>
+  <a href="https://n8n.io/"><img src="https://cdn.simpleicons.org/n8n/EA4B71" width="40" height="40" alt="n8n"/></a>
+</p>
+
+---
+
+### 🏆 Featured Projects & Experiences
+
+<table>
+  <tr>
+    <td width="50%">
+      <h3>🤖 DevZone AI Assistant</h3>
+      <p>Intelligent AI assistant built with Gemini, Flask, Next.js and MongoDB, featuring conversational AI and document/web content processing.</p>
+    </td>
+    <td width="50%">
+      <h3>🛰️ CMA CGM – Satellite Segmentation</h3>
+      <p>Deep Learning solution using U-Net for satellite image segmentation, achieving 92.4% IoU, combined with CrewAI agents to automate workflows.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3>🔍 Sagemcom – PCB Detection</h3>
+      <p>Computer Vision pipeline combining YOLOv8 and CoAtNet for PCB component detection and classification, trained on approximately 4,000 images.</p>
+    </td>
+    <td width="50%">
+      <h3>🏆 AI & Finance Hackathon</h3>
+      <p>24-hour AI and finance competition, developing an innovative solution with a team and winning a 2,500 TND prize.</p>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 📈 GitHub Statistics
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=rhnedhirrh&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rhnedhirrh&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+</p>
+
+<p align="center">
+  <img width="70%" src="https://streak-stats.demolab.com?user=rhnedhirrh&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+</p>
+
+---
+
+<p align="center">
+  ⭐ <i>Always learning, building, and exploring the possibilities of Artificial Intelligence.</i> ⭐
+</p>
